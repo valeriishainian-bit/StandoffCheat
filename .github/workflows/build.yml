@@ -25,7 +25,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-13
+    runs-on: macos-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -77,7 +77,7 @@ jobs:
           mkdir -p output
           bash shellswap.sh "${{ steps.ipa.outputs.ipa_file }}" "${{ github.event.inputs.target || 'AppMetricaLog' }}" "output/Standoff2-cheat.ipa"
         env:
-          CODE_SIGN_IDENTITY: "${{ github.event.inputs.sign }}"
+         CODE_SIGN_IDENTITY: "${{ github.event.inputs.sign }}"
 
       - name: Inject dylib into IPA
         if: ${{ github.event.inputs.mode == 'inject' }}
