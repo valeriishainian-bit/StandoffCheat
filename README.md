@@ -41,4 +41,4 @@ Requires: Xcode + iOS SDK, [insert_dylib](https://github.com/Tyilo/insert_dylib)
 
 - Aimbot and ESP only touch camera rotation and rendering — nothing a server-side validator checks (collider/ammo/damage are server-validated).
 - Recoil nullification is client-side visual only.
-- The dylib binds IL2CPP exports via `dlsym` and resolves classes lazily, so it keeps working across game updates while class names hold.
+- The dylib binds IL2CPP exports via `dlsym` and resolves classes lazily, so it keeps working across game updates while class names hold. 
